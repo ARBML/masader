@@ -1,0 +1,51 @@
+{
+    "Name": "Moroccan Darija Narration Lines",
+    "Dialect Subsets": [],
+    "HF Link": "https://huggingface.co/datasets/wadifainfo/moroccan-darija-narration-lines",
+    "Link": "https://huggingface.co/datasets/wadifainfo/moroccan-darija-narration-lines",
+    "License": "CC BY 4.0",
+    "Year": 2026,
+    "Language": "ar",
+    "Dialect": "Morocco",
+    "Source": [
+        "web pages"
+    ],
+    "Domain": [
+        "education"
+    ],
+    "Form": "text",
+    "Annotation Style": [
+        "human annotation"
+    ],
+    "Description": "6,524 aligned pairs of Moroccan Darija lines (about 70.7K words) from 131 public explainer videos about Moroccan public-sector jobs, exams and salaries: an on-screen caption in clean Darija with Latin digits, and the spoken form with numbers written out as Darija words.",
+    "Volume": 6524.0,
+    "Unit": "sentences",
+    "Provider": [
+        "Wadifa Info"
+    ],
+    "Derived From": [],
+    "Paper Title": "Moroccan Darija Narration Lines (dataset card)",
+    "Paper Link": "https://huggingface.co/datasets/wadifainfo/moroccan-darija-narration-lines",
+    "Script": "Arab",
+    "Tokenized": false,
+    "Host": "HuggingFace",
+    "Access": "Free",
+    "Cost": "",
+    "Has Splits": false,
+    "Partial": false,
+    "Tasks": [
+        "language modeling",
+        "dialect identification"
+    ],
+    "Venue Title": "other",
+    "Venue Type": "preprint",
+    "Venue Name": "",
+    "Authors": [
+        "Wadifa Info"
+    ],
+    "Affiliations": [
+        "Wadifa Info"
+    ],
+    "Abstract": "A parallel corpus of Moroccan Arabic (Darija) written in Arabic script. Each row pairs the caption shown on screen with the spoken script of the same line, where numbers, dates and amounts are spelled out in Darija words. Lines come from 131 public videos of the Wadifa Info channel on public-sector recruitment in Morocco; a videos config links each line to its source video. Useful for Darija number verbalisation, text normalisation and domain language modelling.",
+    "Added By": "wadifainfo"
+}
