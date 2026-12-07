@@ -1,0 +1,45 @@
+{
+    "Name": "Abed Alhakim Freihat",
+    "Dialect Subsets": [],
+    "HF Link": "https://huggingface.co/datasets/MBZUAI/AraCuisine",
+    "Link": "https://github.com/mbzuai-nlp/arabic-cuisine",
+    "License": "CC BY 4.0",
+    "Year": 2026,
+    "Language": "ar",
+    "Dialect": "mixed",
+    "Source": [
+        "other",
+        "web pages"
+    ],
+    "Domain": [
+        "culture"
+    ],
+    "Form": "text",
+    "Annotation Style": [
+        "other"
+    ],
+    "Description": "",
+    "Volume": 0.0,
+    "Unit": "hours",
+    "Provider": [],
+    "Derived From": [],
+    "Paper Title": "ARACUISINE: Culturally Grounded Instruction-Tuning and Benchmarking for Arabic Culinary Reasoning",
+    "Paper Link": "https://arxiv.org/pdf/2612.07244.pdf",
+    "Script": "Arab",
+    "Tokenized": false,
+    "Host": "other",
+    "Access": "With-Fee",
+    "Cost": "",
+    "Has Splits": false,
+    "Partial": false,
+    "Tasks": [
+        "language modeling"
+    ],
+    "Venue Title": "EACL",
+    "Venue Type": "conference",
+    "Venue Name": "Conference of the European Chapter of the Association for Computational Linguistics",
+    "Authors": [],
+    "Affiliations": [],
+    "Abstract": "An Arabic recipe can tell us more than how to cook a dish. Its name, ingredients, and prepa- ration steps can offer clues to where it comes from and whether it meets dietary or religious requirements. Yet, few resources are available for training and evaluating models to under- stand cuisine. To bridge this gap, we introduce ARACUISINE, which consists of an instruction- fine-tuning corpus (ARACUISINE-IFT) and a benchmark (ARACUISINE-BENCH) for Arabic culinary reasoning. To build ARACUISINE- IFT, we applied semantic normalization to 65K Arabic recipes, mapped ingredient names to canonical forms, and used symbolic rules to check constraints. We rewrote the instruc- tions while preserving their task labels and supporting recipe evidence, obtaining 475K instruction\u2013response pairs. We further created ARACUISINE-BENCH, which contains 1,532 human-validated questions, each with five an- swer choices, covering culinary facts, prepara- tion steps, place of origin, as well as dietary and religious constraints. Our experiments show that fine-tuning on ARACUISINE-IFT yields accuracy gains ranging from 2.43 to 9.22 per- centage points across five models, over cor- responding baselines. Our code, benchmark metadata, and evaluation scripts are freely avail- able at https://github.com/mbzuai-nlp/a rabic-cuisine.",
+    "Added By": "Abed Alhakim Freihat"
+}
