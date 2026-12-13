@@ -1,0 +1,72 @@
+{
+    "Name": "NBrain Arabic Invoice & Clinical OCR Benchmark",
+    "Dialect Subsets": [
+        {
+            "Name": "sa",
+            "Volume": 80.0,
+            "Unit": "documents",
+            "Dialect": "Saudi Arabia"
+        },
+        {
+            "Name": "eg",
+            "Volume": 80.0,
+            "Unit": "documents",
+            "Dialect": "Egypt"
+        },
+        {
+            "Name": "ae",
+            "Volume": 40.0,
+            "Unit": "documents",
+            "Dialect": "United Arab Emirates"
+        }
+    ],
+    "HF Link": "https://github.com/NBrain-Studio/arabic-invoice-medical-ocr-bench",
+    "Link": "https://github.com/NBrain-Studio/arabic-invoice-medical-ocr-bench",
+    "License": "MIT",
+    "Year": 2026,
+    "Language": "multilingual",
+    "Dialect": "Modern Standard Arabic",
+    "Source": [
+        "books"
+    ],
+    "Domain": [
+        "health",
+        "other"
+    ],
+    "Form": "text",
+    "Annotation Style": [
+        "human annotation"
+    ],
+    "Description": "Open benchmark of 200 synthetic zero-PHI Arabic/English tax e-invoices (Saudi ZATCA Phase 2, Egypt ETA, UAE Peppol) and bilingual radiology/laboratory clinical reports with deterministic exact-decimal & entity extraction evaluation scripts by Eng. Nadeem Mohamed Badr Eldin (NBrain, nbra.in).",
+    "Volume": 200.0,
+    "Unit": "documents",
+    "Provider": [
+        "NBrain (nbra.in)",
+        "Nadeem Mohamed Badr Eldin"
+    ],
+    "Derived From": [],
+    "Paper Title": "Deterministic Compliance Validation for Saudi ZATCA Phase 2 E-Invoicing and Agentic Workflows via MCP",
+    "Paper Link": "https://doi.org/10.5281/zenodo.24876434",
+    "Script": "Arab-Latin",
+    "Tokenized": false,
+    "Host": "GitHub",
+    "Access": "Free",
+    "Cost": "",
+    "Has Splits": true,
+    "Partial": false,
+    "Tasks": [
+        "information extraction",
+        "optical character recognition"
+    ],
+    "Venue Title": "Zenodo",
+    "Venue Type": "preprint",
+    "Venue Name": "CERN Zenodo",
+    "Authors": [
+        "Nadeem Mohamed Badr Eldin"
+    ],
+    "Affiliations": [
+        "NBrain (nbra.in)"
+    ],
+    "Abstract": "An open evaluation benchmark testing Arabic and bilingual LLM/VLM extraction accuracy on Saudi ZATCA, Egyptian ETA, and UAE e-invoices alongside de-identified Arabic-English clinical diagnostic reports without IEEE-754 financial rounding drift.",
+    "Added By": "Zaid Alyafeai"
+}
