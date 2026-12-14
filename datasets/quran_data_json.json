@@ -1,0 +1,47 @@
+{
+    "Name": "Quran Data JSON",
+    "Dialect Subsets": [],
+    "HF Link": "",
+    "Link": "https://github.com/meibassam/Quran-Data-JSON",
+    "License": "MIT License",
+    "Year": 2026,
+    "Language": "multilingual",
+    "Dialect": "Classical Arabic",
+    "Source": [
+        "books",
+        "public datasets"
+    ],
+    "Domain": [
+        "religion"
+    ],
+    "Form": "text",
+    "Annotation Style": [
+        "none"
+    ],
+    "Description": "109 tafsirs (56 in Arabic) and 87 Quran translations in 62 languages, aligned per ayah in JSON, one file per surah",
+    "Volume": 196.0,
+    "Unit": "documents",
+    "Provider": [],
+    "Derived From": [],
+    "Paper Title": "Quran Data JSON: 109 Tafsirs and 87 Quran Translations in 62 Languages",
+    "Paper Link": "https://github.com/meibassam/Quran-Data-JSON",
+    "Script": "Arab-Latin",
+    "Tokenized": false,
+    "Host": "GitHub",
+    "Access": "Free",
+    "Cost": "",
+    "Has Splits": false,
+    "Partial": true,
+    "Tasks": [
+        "machine translation",
+        "cross-lingual information retrieval",
+        "language modeling"
+    ],
+    "Venue Title": "other",
+    "Venue Type": "preprint",
+    "Venue Name": "",
+    "Authors": [],
+    "Affiliations": [],
+    "Abstract": "Quran Data JSON is an open dataset of Quran commentaries (tafsirs) and Quran translations in JSON. It holds 109 tafsirs, 56 of them classical and modern Arabic works such as Al-Tabari, Ibn Kathir, Al-Qurtubi, Al-Baghawi and Al-Saadi, and 87 Quran translations in 62 languages. Every text is aligned to the 6,236 ayahs of the 114 surahs, one JSON file per surah, keyed by ayah number. Translations come from QuranEnc and fawazahmed0/quran-api; tafsirs mainly from spa5k/tafsir_api (quran.com). The texts were checked against the Quran text and their sources, and every fix is documented in the README.",
+    "Added By": "meibassam"
+}
