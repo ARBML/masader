@@ -1,0 +1,53 @@
+{
+    "Name": "Dubai Housing Docs Bench",
+    "Dialect Subsets": [],
+    "HF Link": "https://huggingface.co/datasets/taza-ae/dubai-housing-docs-bench",
+    "Link": "https://taza.ae/open-data/",
+    "License": "CC BY 4.0",
+    "Year": 2026,
+    "Language": "multilingual",
+    "Dialect": "Gulf",
+    "Source": [
+        "manual construction",
+        "other"
+    ],
+    "Domain": [
+        "law",
+        "finance"
+    ],
+    "Form": "text",
+    "Annotation Style": [
+        "machine annotation"
+    ],
+    "Description": "600 synthetic bilingual English and Arabic Dubai housing documents (tenancy contracts, rent receipts, utility bills, service-charge notices, and cheques) rendered as clean scans and phone photos, stamped SPECIMEN, with exact ground-truth field annotations for OCR and document vision benchmarks.",
+    "Volume": 600.0,
+    "Unit": "documents",
+    "Provider": [
+        "Taza"
+    ],
+    "Derived From": [],
+    "Paper Title": "",
+    "Paper Link": "https://doi.org/10.5281/zenodo.25604597",
+    "Script": "Arab-Latin",
+    "Tokenized": false,
+    "Host": "HuggingFace",
+    "Access": "Free",
+    "Cost": "",
+    "Has Splits": true,
+    "Partial": false,
+    "Tasks": [
+        "optical character recognition",
+        "information extraction"
+    ],
+    "Venue Title": "",
+    "Venue Type": "other",
+    "Venue Name": "",
+    "Authors": [
+        "Taza"
+    ],
+    "Affiliations": [
+        "Taza"
+    ],
+    "Abstract": "A 600-page synthetic bilingual English-Arabic document extraction benchmark covering Dubai tenancy contracts, bills, receipts, notices, and cheques across four layouts, clean scans, and phone captures.",
+    "Added By": "taza-ae"
+}

@@ -1,0 +1,51 @@
+{
+    "Name": "Dubai Property Glossary",
+    "Dialect Subsets": [],
+    "HF Link": "https://github.com/taza-ae/dubai-property-glossary",
+    "Link": "https://taza.ae/open-data/",
+    "License": "CC BY 4.0",
+    "Year": 2026,
+    "Language": "multilingual",
+    "Dialect": "Modern Standard Arabic",
+    "Source": [
+        "public datasets"
+    ],
+    "Domain": [
+        "law"
+    ],
+    "Form": "text",
+    "Annotation Style": [
+        "human annotation"
+    ],
+    "Description": "157 English and Arabic Dubai real estate and tenancy legal terms verbatim from Dubai statutes and Dubai Land Department open-data files, with transliteration, statutory article citations, and official spelling variants.",
+    "Volume": 157.0,
+    "Unit": "tokens",
+    "Provider": [
+        "Taza"
+    ],
+    "Derived From": [],
+    "Paper Title": "",
+    "Paper Link": "https://doi.org/10.5281/zenodo.25319318",
+    "Script": "Arab-Latin",
+    "Tokenized": false,
+    "Host": "GitHub",
+    "Access": "Free",
+    "Cost": "",
+    "Has Splits": false,
+    "Partial": false,
+    "Tasks": [
+        "dictionary",
+        "machine translation"
+    ],
+    "Venue Title": "",
+    "Venue Type": "other",
+    "Venue Name": "",
+    "Authors": [
+        "Taza"
+    ],
+    "Affiliations": [
+        "Taza"
+    ],
+    "Abstract": "Bilingual English-Arabic statutory glossary of 157 Dubai real property and tenancy terms mapped to their exact statutory articles and DLD data fields.",
+    "Added By": "taza-ae"
+}

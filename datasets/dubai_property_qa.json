@@ -1,0 +1,51 @@
+{
+    "Name": "Dubai Property QA",
+    "Dialect Subsets": [],
+    "HF Link": "https://huggingface.co/datasets/taza-ae/dubai-property-qa",
+    "Link": "https://taza.ae/open-data/",
+    "License": "CC BY 4.0",
+    "Year": 2026,
+    "Language": "multilingual",
+    "Dialect": "Modern Standard Arabic",
+    "Source": [
+        "public datasets"
+    ],
+    "Domain": [
+        "law",
+        "finance"
+    ],
+    "Form": "text",
+    "Annotation Style": [
+        "human annotation"
+    ],
+    "Description": "116 bilingual English and Arabic question-answering items testing language models on Dubai property purchase fees, CBUAE mortgage LTV caps, Decree 43/2013 rent increase bands, tenancy notices, Ejari fees, and Golden Visa thresholds, each linked to a cited official statutory source.",
+    "Volume": 232.0,
+    "Unit": "sentences",
+    "Provider": [
+        "Taza"
+    ],
+    "Derived From": [],
+    "Paper Title": "",
+    "Paper Link": "https://github.com/taza-ae/dubai-property-qa",
+    "Script": "Arab-Latin",
+    "Tokenized": false,
+    "Host": "HuggingFace",
+    "Access": "Free",
+    "Cost": "",
+    "Has Splits": true,
+    "Partial": false,
+    "Tasks": [
+        "question answering"
+    ],
+    "Venue Title": "",
+    "Venue Type": "other",
+    "Venue Name": "",
+    "Authors": [
+        "Taza"
+    ],
+    "Affiliations": [
+        "Taza"
+    ],
+    "Abstract": "Bilingual English-Arabic regulatory QA evaluation benchmark (116 parallel items) grounded in cited Dubai Land Department, RERA, and Central Bank of the UAE rules.",
+    "Added By": "taza-ae"
+}

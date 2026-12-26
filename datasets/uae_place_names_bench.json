@@ -1,0 +1,52 @@
+{
+    "Name": "UAE Place Names Bench",
+    "Dialect Subsets": [],
+    "HF Link": "https://huggingface.co/datasets/taza-ae/uae-place-names-bench",
+    "Link": "https://taza.ae/open-data/",
+    "License": "CC BY 4.0",
+    "Year": 2026,
+    "Language": "multilingual",
+    "Dialect": "Gulf",
+    "Source": [
+        "public datasets"
+    ],
+    "Domain": [
+        "general"
+    ],
+    "Form": "text",
+    "Annotation Style": [
+        "human annotation",
+        "metadata-derived"
+    ],
+    "Description": "Cross-lingual Arabic-to-English and English-to-Arabic retrieval and pair-matching benchmark covering 394 official United Arab Emirates place names and every spelling variant recorded in official registers, including near-duplicate numbered community siblings.",
+    "Volume": 394.0,
+    "Unit": "sentences",
+    "Provider": [
+        "Taza"
+    ],
+    "Derived From": [],
+    "Paper Title": "",
+    "Paper Link": "https://doi.org/10.5281/zenodo.25594806",
+    "Script": "Arab-Latin",
+    "Tokenized": false,
+    "Host": "HuggingFace",
+    "Access": "Free",
+    "Cost": "",
+    "Has Splits": true,
+    "Partial": false,
+    "Tasks": [
+        "information retrieval",
+        "transliteration"
+    ],
+    "Venue Title": "",
+    "Venue Type": "other",
+    "Venue Name": "",
+    "Authors": [
+        "Taza"
+    ],
+    "Affiliations": [
+        "Taza"
+    ],
+    "Abstract": "Evaluates multilingual embedding and search models on matching 394 official UAE place names across Arabic and English register spellings in both directions.",
+    "Added By": "taza-ae"
+}
