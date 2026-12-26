@@ -3,55 +3,55 @@
     "Dialect Subsets": [
         {
             "Name": "Egypt",
-            "Volume": 2565.0,
+            "Volume": 2888.0,
             "Unit": "tokens",
             "Dialect": "Egypt"
         },
         {
             "Name": "Levant",
-            "Volume": 2603.0,
+            "Volume": 2922.0,
             "Unit": "tokens",
             "Dialect": "Levant"
         },
         {
             "Name": "Palestine",
-            "Volume": 1301.0,
+            "Volume": 1304.0,
             "Unit": "tokens",
             "Dialect": "Palestine"
         },
         {
             "Name": "Syria",
-            "Volume": 33.0,
+            "Volume": 45.0,
             "Unit": "tokens",
             "Dialect": "Syria"
         },
         {
             "Name": "Lebanon",
-            "Volume": 32.0,
+            "Volume": 40.0,
             "Unit": "tokens",
             "Dialect": "Lebanon"
         },
         {
             "Name": "Jordan",
-            "Volume": 25.0,
+            "Volume": 39.0,
             "Unit": "tokens",
             "Dialect": "Jordan"
         },
         {
             "Name": "Iraq",
-            "Volume": 2410.0,
+            "Volume": 2676.0,
             "Unit": "tokens",
             "Dialect": "Iraq"
         },
         {
             "Name": "Gulf",
-            "Volume": 2674.0,
+            "Volume": 2959.0,
             "Unit": "tokens",
             "Dialect": "Gulf"
         },
         {
             "Name": "Kuwait",
-            "Volume": 12.0,
+            "Volume": 24.0,
             "Unit": "tokens",
             "Dialect": "Kuwait"
         },
@@ -75,19 +75,19 @@
         },
         {
             "Name": "Saudi Arabia",
-            "Volume": 1978.0,
+            "Volume": 2094.0,
             "Unit": "tokens",
             "Dialect": "Saudi Arabia"
         },
         {
             "Name": "Yemen",
-            "Volume": 1123.0,
+            "Volume": 1134.0,
             "Unit": "tokens",
             "Dialect": "Yemen"
         },
         {
             "Name": "Sudan",
-            "Volume": 1306.0,
+            "Volume": 1503.0,
             "Unit": "tokens",
             "Dialect": "Sudan"
         },
@@ -99,25 +99,25 @@
         },
         {
             "Name": "Morocco",
-            "Volume": 2722.0,
+            "Volume": 2994.0,
             "Unit": "tokens",
             "Dialect": "Morocco"
         },
         {
             "Name": "Algeria",
-            "Volume": 2169.0,
+            "Volume": 2376.0,
             "Unit": "tokens",
             "Dialect": "Algeria"
         },
         {
             "Name": "Tunisia",
-            "Volume": 2526.0,
+            "Volume": 2751.0,
             "Unit": "tokens",
             "Dialect": "Tunisia"
         },
         {
             "Name": "Libya",
-            "Volume": 1087.0,
+            "Volume": 1100.0,
             "Unit": "tokens",
             "Dialect": "Libya"
         },
@@ -149,7 +149,7 @@
         "inherited annotation"
     ],
     "Description": "Open collaborative dictionary of spoken Arabic: each Modern Standard Arabic headword lists the forms the dialects use for it, each attributed to one variety, with usage notes and example sentences. More than half of the forms were drafted by a language model; those not yet confirmed by a speaker are flagged.",
-    "Volume": 25072.0,
+    "Volume": 27355.0,
     "Unit": "tokens",
     "Provider": [
         "Lahga"
