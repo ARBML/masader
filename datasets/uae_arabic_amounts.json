@@ -1,0 +1,53 @@
+{
+    "Name": "UAE Arabic Amounts",
+    "Dialect Subsets": [],
+    "HF Link": "https://huggingface.co/datasets/taza-ae/uae-arabic-amounts",
+    "Link": "https://taza.ae/open-data/",
+    "License": "CC BY 4.0",
+    "Year": 2026,
+    "Language": "multilingual",
+    "Dialect": "Modern Standard Arabic",
+    "Source": [
+        "manual construction",
+        "other"
+    ],
+    "Domain": [
+        "finance",
+        "law"
+    ],
+    "Form": "text",
+    "Annotation Style": [
+        "human annotation"
+    ],
+    "Description": "2,637 test rows (1,501 UAE dirham cheque amounts and 1,136 whole numbers) written out in Arabic and English words with the Arabic grammar rule behind every word and an automated checker grading wording accuracy.",
+    "Volume": 2637.0,
+    "Unit": "sentences",
+    "Provider": [
+        "Taza"
+    ],
+    "Derived From": [],
+    "Paper Title": "",
+    "Paper Link": "https://doi.org/10.5281/zenodo.25604630",
+    "Script": "Arab-Latin",
+    "Tokenized": false,
+    "Host": "HuggingFace",
+    "Access": "Free",
+    "Cost": "",
+    "Has Splits": false,
+    "Partial": false,
+    "Tasks": [
+        "grammatical analysis",
+        "financial analysis"
+    ],
+    "Venue Title": "",
+    "Venue Type": "other",
+    "Venue Name": "",
+    "Authors": [
+        "Taza"
+    ],
+    "Affiliations": [
+        "Taza"
+    ],
+    "Abstract": "Rule-annotated Arabic and English verbalization benchmark for 1,501 UAE dirham cheque amounts and 1,136 whole numbers, with a deterministic grading script.",
+    "Added By": "taza-ae"
+}
