@@ -1,0 +1,60 @@
+{
+    "Name": "MizanBench-v2",
+    "Dialect Subsets": [],
+    "HF Link": "https://huggingface.co/datasets/MizanBench/MizanBench-v2",
+    "Link": "https://github.com/abdulrahimiqbal/mizanbench",
+    "License": "Apache-2.0",
+    "Year": 2026,
+    "Language": "ar",
+    "Dialect": "mixed",
+    "Source": [
+        "manual construction",
+        "other"
+    ],
+    "Domain": [
+        "law",
+        "finance",
+        "education",
+        "science",
+        "technology"
+    ],
+    "Form": "text",
+    "Annotation Style": [
+        "machine annotation",
+        "human validation"
+    ],
+    "Description": "Deterministic, zero-LLM-judge Arabic and Pan-GCC reasoning benchmark (360 public held-out items across 18 domains) covering 6-nation GCC statutory math, 4-dialect Z3 logic, Arabic coding TCW detection, diacritics/morphology, Ar-IFEval v2, thought-language auditing, and RTL agentic prompt-injection defense.",
+    "Volume": 360.0,
+    "Unit": "sentences",
+    "Provider": [
+        "Rolu Labs"
+    ],
+    "Derived From": [],
+    "Paper Title": "MizanBench v2: Deterministic Pan-GCC Statutory, Multi-Dialect Z3, Arabic Coding TCW, Thought-Language, and RTL Agentic Evaluation",
+    "Paper Link": "https://doi.org/10.5281/zenodo.25425557",
+    "Script": "Arab",
+    "Tokenized": false,
+    "Host": "HuggingFace",
+    "Access": "Free",
+    "Cost": "",
+    "Has Splits": true,
+    "Partial": false,
+    "Tasks": [
+        "math solving",
+        "code generation",
+        "instruction following",
+        "safety evaluation",
+        "agentic AI evaluation"
+    ],
+    "Venue Title": "other",
+    "Venue Type": "preprint",
+    "Venue Name": "",
+    "Authors": [
+        "Rahim Iqbal"
+    ],
+    "Affiliations": [
+        "Rolu Labs"
+    ],
+    "Abstract": "Static Arabic multiple-choice leaderboards saturate while obscuring four failure modes that block sovereign and regulated enterprise deployments across the Gulf Cooperation Council (GCC): cross-jurisdiction statutory arithmetic errors, silent cross-lingual chain-of-thought (CoT) pivoting into English, Test-Case-Passing Wrong (TCW) false positives in Arabic algorithmic code generation, and right-to-left (RTL) enterprise agent prompt-injection and ApprovalGate failures. We introduce MizanBench v2.0, an independent, 100% deterministic, zero-LLM-as-a-judge evaluation suite spanning 18 verifiable domains (360 public held-out items across seeds 951,000-985,019 plus a strictly offline 180-item quarterly rotating private holdout). MizanBench v2.0 covers all 6 GCC jurisdictions (Saudi Arabia, UAE, Qatar, Kuwait, Bahrain, Oman) using exact rational arithmetic (fractions.Fraction), 4-register multi-dialectal Z3 SMT deduction (MSA, Gulf, Levantine, Egyptian), competition algebra, vocalized diacritics and morphology, an AST-screened isolated Python sandbox measuring Arabic coding TCW rates, strict Ar-IFEval v2, and deterministic RTL tool-use with ISO-7064 Mod-97 24-character Saudi IBAN, 10-digit Luhn ID, ApprovalGate, and Arabic indirect prompt-injection checks. All code, verifiers, public splits, SHA-256 receipts, and LightEval/lm-eval integrations are open under Apache-2.0.",
+    "Added By": "Rahim Iqbal"
+}
